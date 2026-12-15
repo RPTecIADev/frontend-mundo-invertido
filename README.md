@@ -116,7 +116,15 @@ frontend-mundo-invertido/
 - [WCAG 2](https://www.w3.org/WAI/WCAG21/quickref/) 
 - [Figma](https://www.figma.com/file/I3Q42CcVUziRN3iMfTrbfb/Stranger-Things?node-id=0%3A1) 
 - [Demo](https://micheleambrosio.github.io/semana-frontend-mundo-invertido/) 
+
 ## 🌎 Nossas redes sociais
+
+<p>
+    <img align=left margin=10 width=80 src="https://avatars.githubusercontent.com/u/114440054?s=60&v=4"/>
+    <p>&nbsp&nbsp&nbspRafael Rodrigues Pereira<br>
+    &nbsp&nbsp&nbsp<a href="http://instagram.com/rpteciadev">Instagram</a>&nbsp;|&nbsp;<a href="https://github.com/RPTecIADev">GitHub</a>&nbsp;|&nbsp;<a href="https://www.linkedin.com/in/rafaelrpereira/">LinkedIn</a>&nbsp;|&nbsp;<a href="https://www.twitch.tv/rpteciadev">Twitch</a></p>
+</p>
+<br/><br/>
 <p>
     <img align=left margin=10 width=80 src="https://avatars.githubusercontent.com/u/16018277?v=4"/>
     <p>&nbsp&nbsp&nbspDiogo Medeiros Mainardes<br>
